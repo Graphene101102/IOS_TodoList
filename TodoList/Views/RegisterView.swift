@@ -1,10 +1,3 @@
-//
-//  RegisterView.swift
-//  TodoList
-//
-//  Created by Hoàng Nguyễn Quag Việt on 13/11/25.
-//
-
 import SwiftUI
 
 struct RegisterView: View {
@@ -15,7 +8,7 @@ struct RegisterView: View {
         VStack {
             //header
             HeaderView(title: "Register", subtitle: "Start organizing todos", angle: -15, background: .orange)
-                .offset(y: -30)
+                .offset(y: -35)
             
             //Register form
             Form {

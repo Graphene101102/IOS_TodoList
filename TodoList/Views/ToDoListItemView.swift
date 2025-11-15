@@ -1,10 +1,3 @@
-//
-//  ToDoListItemView.swift
-//  TodoList
-//
-//  Created by Hoàng Nguyễn Quag Việt on 13/11/25.
-//
-
 import SwiftUI
 
 struct ToDoListItemView: View {
@@ -28,6 +21,7 @@ struct ToDoListItemView: View {
                 viewmodel.toggleIsDone(item: item)
             } label: {
                 Image(systemName: item.isDone ? "checkmark.circle.fill" : "circle")
+                    .foregroundColor(.blue )
             }
 
             
